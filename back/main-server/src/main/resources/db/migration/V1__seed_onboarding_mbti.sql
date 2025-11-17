@@ -33,7 +33,8 @@ INSERT INTO test_question(id, text) VALUES
 ON CONFLICT (id) DO NOTHING;
 
 -- Choices
-INSERT INTO test_choice(question_id, code, text) VALUES
+INSERT INTO test_choice(question_id, code, text)
+SELECT * FROM (VALUES
   (1,'A','그때 가서 분위기 봐서 정하자~'),
   (1,'B','어제 미리 찾아둔 맛집 리스트 보낼게.'),
   (2,'A','직장 근처 7천원 백반집'),
@@ -52,89 +53,94 @@ INSERT INTO test_choice(question_id, code, text) VALUES
   (8,'B','음… 적당히 무난한 곳은 어때?'),
   (9,'A','분위기도 좋고 음식도 색달랐어. 행복하네😌'),
   (9,'B','시간·가격 모두 효율적이었어. 만족스럽다💼')
-ON CONFLICT ON CONSTRAINT uq_test_choice_question_code DO NOTHING;
+) AS v(question_id, code, text)
+WHERE NOT EXISTS (
+  SELECT 1 FROM test_choice 
+  WHERE test_choice.question_id = v.question_id 
+  AND test_choice.code = v.code
+);
 
 -- Axes per choice (idempotent)
 -- q1
 INSERT INTO test_choice_axis(choice_id, axis)
 SELECT id, 'M' FROM test_choice WHERE question_id=1 AND code='A'
 UNION ALL SELECT id, 'P' FROM test_choice WHERE question_id=1 AND code='A'
-ON CONFLICT DO NOTHING;
+ON CONFLICT (choice_id, axis) DO NOTHING;
 INSERT INTO test_choice_axis(choice_id, axis)
 SELECT id, 'N' FROM test_choice WHERE question_id=1 AND code='B'
 UNION ALL SELECT id, 'Q' FROM test_choice WHERE question_id=1 AND code='B'
-ON CONFLICT DO NOTHING;
+ON CONFLICT (choice_id, axis) DO NOTHING;
 
 -- q2
 INSERT INTO test_choice_axis(choice_id, axis)
 SELECT id, 'P' FROM test_choice WHERE question_id=2 AND code='A'
 UNION ALL SELECT id, 'T' FROM test_choice WHERE question_id=2 AND code='A'
-ON CONFLICT DO NOTHING;
+ON CONFLICT (choice_id, axis) DO NOTHING;
 INSERT INTO test_choice_axis(choice_id, axis)
 SELECT id, 'Q' FROM test_choice WHERE question_id=2 AND code='B'
 UNION ALL SELECT id, 'D' FROM test_choice WHERE question_id=2 AND code='B'
-ON CONFLICT DO NOTHING;
+ON CONFLICT (choice_id, axis) DO NOTHING;
 
 -- q3
 INSERT INTO test_choice_axis(choice_id, axis)
 SELECT id, 'A' FROM test_choice WHERE question_id=3 AND code='A'
-ON CONFLICT DO NOTHING;
+ON CONFLICT (choice_id, axis) DO NOTHING;
 INSERT INTO test_choice_axis(choice_id, axis)
 SELECT id, 'S' FROM test_choice WHERE question_id=3 AND code='B'
-ON CONFLICT DO NOTHING;
+ON CONFLICT (choice_id, axis) DO NOTHING;
 
 -- q4
 INSERT INTO test_choice_axis(choice_id, axis)
 SELECT id, 'T' FROM test_choice WHERE question_id=4 AND code='A'
-ON CONFLICT DO NOTHING;
+ON CONFLICT (choice_id, axis) DO NOTHING;
 INSERT INTO test_choice_axis(choice_id, axis)
 SELECT id, 'D' FROM test_choice WHERE question_id=4 AND code='B'
-ON CONFLICT DO NOTHING;
+ON CONFLICT (choice_id, axis) DO NOTHING;
 
 -- q5
 INSERT INTO test_choice_axis(choice_id, axis)
 SELECT id, 'M' FROM test_choice WHERE question_id=5 AND code='A'
 UNION ALL SELECT id, 'D' FROM test_choice WHERE question_id=5 AND code='A'
-ON CONFLICT DO NOTHING;
+ON CONFLICT (choice_id, axis) DO NOTHING;
 INSERT INTO test_choice_axis(choice_id, axis)
 SELECT id, 'N' FROM test_choice WHERE question_id=5 AND code='B'
 UNION ALL SELECT id, 'T' FROM test_choice WHERE question_id=5 AND code='B'
-ON CONFLICT DO NOTHING;
+ON CONFLICT (choice_id, axis) DO NOTHING;
 
 -- q6
 INSERT INTO test_choice_axis(choice_id, axis)
 SELECT id, 'A' FROM test_choice WHERE question_id=6 AND code='A'
-ON CONFLICT DO NOTHING;
+ON CONFLICT (choice_id, axis) DO NOTHING;
 INSERT INTO test_choice_axis(choice_id, axis)
 SELECT id, 'S' FROM test_choice WHERE question_id=6 AND code='B'
-ON CONFLICT DO NOTHING;
+ON CONFLICT (choice_id, axis) DO NOTHING;
 
 -- q7
 INSERT INTO test_choice_axis(choice_id, axis)
 SELECT id, 'T' FROM test_choice WHERE question_id=7 AND code='A'
-ON CONFLICT DO NOTHING;
+ON CONFLICT (choice_id, axis) DO NOTHING;
 INSERT INTO test_choice_axis(choice_id, axis)
 SELECT id, 'D' FROM test_choice WHERE question_id=7 AND code='B'
-ON CONFLICT DO NOTHING;
+ON CONFLICT (choice_id, axis) DO NOTHING;
 
 -- q8
 INSERT INTO test_choice_axis(choice_id, axis)
 SELECT id, 'A' FROM test_choice WHERE question_id=8 AND code='A'
-ON CONFLICT DO NOTHING;
+ON CONFLICT (choice_id, axis) DO NOTHING;
 INSERT INTO test_choice_axis(choice_id, axis)
 SELECT id, 'S' FROM test_choice WHERE question_id=8 AND code='B'
-ON CONFLICT DO NOTHING;
+ON CONFLICT (choice_id, axis) DO NOTHING;
 
 -- q9
 INSERT INTO test_choice_axis(choice_id, axis)
 SELECT id, 'M' FROM test_choice WHERE question_id=9 AND code='A'
 UNION ALL SELECT id, 'D' FROM test_choice WHERE question_id=9 AND code='A'
 UNION ALL SELECT id, 'Q' FROM test_choice WHERE question_id=9 AND code='A'
-ON CONFLICT DO NOTHING;
+ON CONFLICT (choice_id, axis) DO NOTHING;
 INSERT INTO test_choice_axis(choice_id, axis)
 SELECT id, 'N' FROM test_choice WHERE question_id=9 AND code='B'
 UNION ALL SELECT id, 'T' FROM test_choice WHERE question_id=9 AND code='B'
 UNION ALL SELECT id, 'P' FROM test_choice WHERE question_id=9 AND code='B'
-ON CONFLICT DO NOTHING;
+ON CONFLICT (choice_id, axis) DO NOTHING;
 
 

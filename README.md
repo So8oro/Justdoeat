@@ -179,25 +179,29 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="280">
+    <td align="center" width="50%">
       <img src="assets/모임 목록.png" width="240" alt="모임 목록" /><br/>
       <sub>모임 목록</sub>
     </td>
-    <td align="center" width="280">
+    <td align="center" width="50%">
       <img src="assets/모임 상세페이지.png" width="240" alt="모임 상세" /><br/>
       <sub>모임 상세 · 약속</sub>
     </td>
   </tr>
   <tr>
-    <td align="center" width="280">
-      <img src="assets/모임링크 공유.png" width="280" alt="모임 초대 링크 공유" /><br/>
+    <td align="center" colspan="2">
+      <img src="assets/모임링크 공유.png" width="240" alt="모임 초대 링크 공유" /><br/>
       <sub>모임 초대 링크 공유</sub>
     </td>
   </tr>
   <tr>
-    <td align="center" width="280">
-      <img src="assets/약속장소세트 추천.png" width="280" alt="후보 식당 추천" /><br/>
-      <sub>약속 후보 식당 세트</sub>
+    <td align="center" width="50%">
+      <img src="assets/약속장소세트-추천-상단.png" width="240" alt="약속 후보 식당 목록" /><br/>
+      <sub>후보 식당 목록</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/약속장소세트-추천-하단.png" width="240" alt="세트 이동 및 결정" /><br/>
+      <sub>세트 이동 · 결정 도구</sub>
     </td>
   </tr>
 </table>

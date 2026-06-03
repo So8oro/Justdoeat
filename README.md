@@ -119,14 +119,24 @@
 
 **먹BTI** 설문과 **호불호 빙고**로 취향을 수집하고, 16가지 유형 결과를 공유·**회원가입 시 태그 선호도**로 반영합니다.
 
-<p align="center">
-  <img src="assets/온보딩 퀴즈.png" width="45%" alt="먹BTI 설문" />
-  <img src="assets/온보딩 호불호빙고.png" width="45%" alt="호불호 빙고" />
-</p>
-
-<p align="center">
-  <img src="assets/먹BTI 결과.png" width="70%" alt="먹BTI 결과" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="280">
+      <img src="assets/온보딩 퀴즈.png" width="240" alt="먹BTI 설문" /><br/>
+      <sub>먹BTI 설문</sub>
+    </td>
+    <td align="center" width="280">
+      <img src="assets/온보딩 호불호빙고.png" width="240" alt="호불호 빙고" /><br/>
+      <sub>호불호 빙고</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <img src="assets/먹BTI 결과.png" width="240" alt="먹BTI 결과" /><br/>
+      <sub>먹BTI 결과 · 회원가입 연동</sub>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
@@ -136,7 +146,8 @@
 **HOLD / DISLIKE / SELECT** 액션으로 피드를 탐색하고, ML·규칙 기반 개인화 점수로 다음 후보를 추천합니다.
 
 <p align="center">
-  <img src="assets/스와이프 - 갈게요.png" width="70%" alt="스와이프 피드" />
+  <img src="assets/스와이프 - 갈게요.png" width="280" alt="스와이프 피드" /><br/>
+  <sub>스와이프 피드 (SELECT)</sub>
 </p>
 
 <br/>
@@ -146,29 +157,50 @@
 
 **상권(지역) 선택**, 카테고리별 **인기 식당 Top10**, 이전에 선택한 식당에 대한 **방문 여부 피드백**으로 추천을 보완합니다.
 
-<p align="center">
-  <img src="assets/메인 화면.png" width="70%" alt="메인 페이지" />
-</p>
-
-<p align="center">
-  <img src="assets/메인화면2 - 약속 종료 후 방문시.png" width="70%" alt="방문 피드백 배너" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="280">
+      <img src="assets/메인 화면.png" width="240" alt="메인 페이지" /><br/>
+      <sub>메인 · 인기 식당</sub>
+    </td>
+    <td align="center" width="280">
+      <img src="assets/메인화면2 - 약속 종료 후 방문시.png" width="240" alt="방문 피드백" /><br/>
+      <sub>방문 여부 피드백</sub>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
 ### 👥 모임 · 약속
 > **"친구들과 함께 약속 잡기"**
 
-**모임(룸) 생성·초대**, 멤버 관리, **약속(플랜) 생성**과 **후보 식당 세트** 추천까지 한 흐름으로 이어집니다.
+**모임(룸) 생성·초대 링크 공유**, 멤버 관리, **약속(플랜) 생성**과 **후보 식당 세트** 추천까지 한 흐름으로 이어집니다.
 
-<p align="center">
-  <img src="assets/모임 목록.png" width="45%" alt="모임 목록" />
-  <img src="assets/모임 상세페이지.png" width="45%" alt="모임 상세" />
-</p>
-
-<p align="center">
-  <img src="assets/약속장소세트 추천.png" width="70%" alt="약속 후보 식당 추천" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="280">
+      <img src="assets/모임 목록.png" width="240" alt="모임 목록" /><br/>
+      <sub>모임 목록</sub>
+    </td>
+    <td align="center" width="280">
+      <img src="assets/모임 상세페이지.png" width="240" alt="모임 상세" /><br/>
+      <sub>모임 상세 · 약속</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <img src="assets/모임링크 공유.png" width="280" alt="모임 초대 링크 공유" /><br/>
+      <sub>모임 초대 링크 공유</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <img src="assets/약속장소세트 추천.png" width="280" alt="후보 식당 추천" /><br/>
+      <sub>약속 후보 식당 세트</sub>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
@@ -177,10 +209,18 @@
 
 후보 식당 중 **투표**로 합의하거나 **룰렛**으로 무작위 확정합니다.
 
-<p align="center">
-  <img src="assets/약속장소 투표.png" width="45%" alt="약속 장소 투표" />
-  <img src="assets/모임 장소 룰렛.png" width="45%" alt="모임 장소 룰렛" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="280">
+      <img src="assets/약속장소 투표.png" width="240" alt="약속 장소 투표" /><br/>
+      <sub>약속 장소 투표</sub>
+    </td>
+    <td align="center" width="280">
+      <img src="assets/모임 장소 룰렛.png" width="240" alt="모임 장소 룰렛" /><br/>
+      <sub>모임 장소 룰렛</sub>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
@@ -190,7 +230,8 @@
 메뉴·평점·설명을 확인하고, **카카오맵**으로 위치를 이어서 봅니다. **검색·북마크**로 관심 식당을 저장합니다.
 
 <p align="center">
-  <img src="assets/식당 상세 정보 확인.png" width="70%" alt="식당 상세" />
+  <img src="assets/식당 상세 정보 확인.png" width="280" alt="식당 상세" /><br/>
+  <sub>식당 상세 · 메뉴 · 카카오맵</sub>
 </p>
 
 <br/>

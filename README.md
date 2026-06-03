@@ -189,13 +189,13 @@
     </td>
   </tr>
   <tr>
-    <td align="center" colspan="2">
+    <td align="center" width="280">
       <img src="assets/모임링크 공유.png" width="280" alt="모임 초대 링크 공유" /><br/>
       <sub>모임 초대 링크 공유</sub>
     </td>
   </tr>
   <tr>
-    <td align="center" colspan="2">
+    <td align="center" width="280">
       <img src="assets/약속장소세트 추천.png" width="280" alt="후보 식당 추천" /><br/>
       <sub>약속 후보 식당 세트</sub>
     </td>
